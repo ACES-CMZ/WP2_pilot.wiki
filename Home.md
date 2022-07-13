@@ -1,0 +1,3 @@
+Welcome to the WP2 SgrB2 pilot wiki!
+
+These pages describe the step-by-step process for fitting spectra, uploading your work, checking others work, and confirming changes...
