@@ -1,6 +1,6 @@
 
 ***
-# Getting started with `ScousePy` fitting
+# Initial fitting of the spectra with `ScousePy`
 ***
 
 Once you have your GitHub repos set up, the next step of the process is to begin fitting the data. The following outlines the steps you will need to take in order to start fitting and each will be described in more detail below:
