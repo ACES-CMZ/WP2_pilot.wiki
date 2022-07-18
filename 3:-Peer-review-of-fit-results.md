@@ -11,6 +11,7 @@ Peer review main steps
 Git process:
 
 * `git remote add upstream git@github.com:ACES-CMZ/WP2_pilot.git` (only need to do this command once.)
+   * If you do `git remote -v`, you should see `origin` pointing to your name and `upstream` pointing to `ACES-CMZ`.
 * `git checkout main`
 * `git pull upstream main`
 * Do “Step 1” in the github command line instructions; they may look like this:
