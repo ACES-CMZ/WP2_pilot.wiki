@@ -21,5 +21,5 @@ Git process:
 * `git add all`
 * `git commit -m “fitting checked and completed #INDEX+1”`
 * `git push <remote repo> <your branch name>:<original branch name>`
-  Example:
+  * Example:
   `git push git@github.com:jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
