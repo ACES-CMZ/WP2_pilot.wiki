@@ -24,19 +24,7 @@ To get started, the first thing you want to do is assign yourself to a PR. This 
 
 navigate to "assignees" and add yourself to the PR. 
 
-To get the initial fitting into a state where you can check the results, you will next need to perform a review. There isn't much to be done here as the main review process will be outlined below. Firstly, click on "add your review"...
-
-![image](https://user-images.githubusercontent.com/11787340/179717383-43df7bf5-09a8-4cea-80fb-8662379ad49f.png)
-
-At the top right navigate to green button "Review changes". This will open a drop down menu where you can add a comment, something like "Beginning review process" and then toggle the "approved" button. 
-
-![image](https://user-images.githubusercontent.com/11787340/179717687-275c807d-9231-4565-a8da-6c164edf27bd.png)
-
-Once complete, the PR should look something like this...
-
-![image](https://user-images.githubusercontent.com/11787340/179717960-fb0c359c-3ff8-431a-90e9-5c34c3cc907a.png)
-
-The first thing you may notice is that there are conflicts in the `run_scouse_chunks.py` script. Click on the "resolve conflicts" button that will take you to the next page. 
+The first thing you may notice is that there may be conflicts in the `run_scouse_chunks.py` script. Click on the "resolve conflicts" button that will take you to the next page. 
 
 ![image](https://user-images.githubusercontent.com/11787340/179718208-bd11d2fa-61b3-432f-b1c8-23aa5715e6ec.png)
 
@@ -47,8 +35,6 @@ The conflicting lines are highlighted. You can simply delete the conflicting lin
 Note how the highlighting has now been removed and the "Mark as resolved" button is now clickable. Clicking on this will produce a green button "Merge". Clicking this will return you to the PR which should now look like this...
 
 ![image](https://user-images.githubusercontent.com/11787340/179718887-b9652c53-d098-4843-8e50-719af1b0dbe7.png)
-
-My comment is included above and the review process can begin. 
 
 **Note that this is the beginning of the review process. Do not click on the "Merge pull request" green button**. Instead continue with the instructions below to continue the review process from the command line. 
 
