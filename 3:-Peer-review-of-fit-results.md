@@ -5,7 +5,7 @@
 
 Once the initial fitting process has been completed, the next step of the procedure is peer review. The following outlines the steps you will need to take in order to review someone's fits and each will be described in more detail below: 
 
-* Assign yourself a PR and perform a quick review 
+* Assign yourself a PR  
 * Make sure you have the main repo added as the remote upstream
 * Make sure you are located on the main branch of your forked repo
 * Pull any changes from the upstream repo
@@ -14,7 +14,7 @@ Once the initial fitting process has been completed, the next step of the proced
 * Add and commit any changes 
 * Push back up to the branch from which the PR came for final review
 
-## Quick review of the initial PR
+## Assign yourself a PR (and resolve minor conflicts if there are any)
 
 Note that all pull requests have to undergo a review by a researcher other than the person who created the PR. This also applies to the initial fitting. A quick look at the PRs listed in the main repo will show that a review is required. 
 
@@ -119,7 +119,7 @@ Now we want to push the changes. To do this use the following...
 
 An example of this would be the following...
 
-`git push git@github.com:jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
+`git push https://github.com/jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
 
 This will push the changes to the remote repo and update the PR. At which point further review will be necessary.
 
