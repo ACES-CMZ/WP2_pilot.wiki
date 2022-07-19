@@ -3,10 +3,17 @@
 # Peer review of fit results
 ***
 
-Peer review main steps
+Once the initial fitting process has been completed, the next step of the procedure is peer review. The following outlines the steps you will need to take in order to review someone's fits and each will be described in more detail below: 
 
-* 
+* Make sure you have the main repo added as the remote upstream
+* Make sure you are located on the main branch of your forked repo
+* Pull any changes from the upstream repo
+* Create a local branch and merge the changes
+* Check the fits
+* Add and commit any changes 
+* Push back up to the branch from which the PR came for final review
 
+## Adding remote upstream
 
 Git process:
 
