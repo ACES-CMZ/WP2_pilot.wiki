@@ -5,6 +5,7 @@
 
 Once the initial fitting process has been completed, the next step of the procedure is peer review. The following outlines the steps you will need to take in order to review someone's fits and each will be described in more detail below: 
 
+* Assign yourself a PR and perform a quick review 
 * Make sure you have the main repo added as the remote upstream
 * Make sure you are located on the main branch of your forked repo
 * Pull any changes from the upstream repo
@@ -12,6 +13,44 @@ Once the initial fitting process has been completed, the next step of the proced
 * Check the fits
 * Add and commit any changes 
 * Push back up to the branch from which the PR came for final review
+
+## Quick review of the initial PR
+
+Note that all pull requests have to undergo a review by a researcher other than the person who created the PR. This also applies to the initial fitting. A quick look at the PRs listed in the main repo will show that a review is required. 
+
+To get started, the first thing you want to do is assign yourself to a PR. This can be done on the right-hand side of the PR screen...
+
+![image](https://user-images.githubusercontent.com/11787340/179717042-8645fbaa-0a0e-49d3-a0c0-888871171928.png)
+
+navigate to "assignees" and add yourself to the PR. 
+
+To get the initial fitting into a state where you can check the results, you will next need to perform a review. There isn't much to be done here as the main review process will be outlined below. Firstly, click on "add your review"...
+
+![image](https://user-images.githubusercontent.com/11787340/179717383-43df7bf5-09a8-4cea-80fb-8662379ad49f.png)
+
+At the top right navigate to green button "Review changes". This will open a drop down menu where you can add a comment, something like "Beginning review process" and then toggle the "approved" button. 
+
+![image](https://user-images.githubusercontent.com/11787340/179717687-275c807d-9231-4565-a8da-6c164edf27bd.png)
+
+Once complete, the PR should look something like this...
+
+![image](https://user-images.githubusercontent.com/11787340/179717960-fb0c359c-3ff8-431a-90e9-5c34c3cc907a.png)
+
+The first thing you may notice is that there are conflicts in the `run_scouse_chunks.py` script. Click on the "resolve conflicts" button that will take you to the next page. 
+
+![image](https://user-images.githubusercontent.com/11787340/179718208-bd11d2fa-61b3-432f-b1c8-23aa5715e6ec.png)
+
+The conflicting lines are highlighted. You can simply delete the conflicting lines. Do do this, cross-reference the chunkID with that of the PR. In the example above, the PR refers to chunk 20. So we can simply delete the lines referring **in this case** to chunk 21 as so...
+
+![image](https://user-images.githubusercontent.com/11787340/179718540-9438e368-81eb-47f5-adda-775296bb22f0.png)
+
+Note how the highlighting has now been removed and the "Mark as resolved" button is now clickable. Clicking on this will produce a green button "Merge". Clicking this will return you to the PR which should now look like this...
+
+![image](https://user-images.githubusercontent.com/11787340/179718887-b9652c53-d098-4843-8e50-719af1b0dbe7.png)
+
+My comment is included above and the review process can begin. 
+
+**Note that this is the beginning of the review process. Do not click on the "Merge pull request" green button**. Instead continue with the instructions below to continue the review process from the command line. 
 
 ## Adding remote upstream
 
