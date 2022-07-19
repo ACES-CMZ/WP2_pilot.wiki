@@ -15,7 +15,82 @@ Once the initial fitting process has been completed, the next step of the proced
 
 ## Adding remote upstream
 
-Git process:
+The first thing that we want to do is make sure that the main repository is added and linked to your fork. If you followed the instructions outlined in page 1 of this wiki, then this should already be the case. To double check first type...
+
+`git remote -v` 
+
+if everything has been set up correctly then you should see something like...
+
+`origin	https://github.com/jdhenshaw/WP2_pilot.git (fetch)` <br>
+`origin	https://github.com/jdhenshaw/WP2_pilot.git (push)` <br>
+`upstream https://github.com/ACES-CMZ/WP2_pilot.git (fetch)` <br>
+`upstream https://github.com/ACES-CMZ/WP2_pilot.git (push)`
+
+If the upstream isn't there you will need to type...
+
+`git remote add upstream https://github.com/ACES-CMZ/WP2_pilot.git`
+
+You can type `git remote -v` again to ensure this now exists. **Note that you can skip this step if the remote upstream was there to start with**.
+
+## Checkout to the main branch
+
+This should be self explanatory but to begin, make sure you are on the main branch by typing...
+
+`git checkout main`
+
+## Pull changes from main to local branch
+
+Here we want to pull the latest version of the main branch to our local branch. This can be done by typing...
+
+`git pull upstream main`
+
+## Preparing for fit checking
+
+This next step of the process follows the first few command line instructions outlined in GitHub for merging a pull request. Though note that we potentially want to make modifications so we don't want to follow these instructions through to completion. We start out by creating a local branch and merging the changes from the PR branch into here for inspection...
+
+`git checkout -b s1.[chunkID].scousepy main`
+`git merge origin/s1[chunkID].scousepy`
+
+where the chunkID is the chunk we are wanting to check that has been fitted by someone else in the team.
+
+## Check the fits
+
+To begin the checking procedure, we first need to modify the `run_scouse_chunks.py` script. Namely you will need to update the following lines
+
+> s1file='s1.[chunkID].scousepy' # You will need to update these accordingly!! <br>
+s2file='s2.[chunkID].scousepy' # You will need to update these accordingly!!
+
+Secondly, you will need to modify the stage 2 command setting `refit=True`. This will allow you to re-enter the fitter, but this time all of the model solutions that are displayed are those selected by the other user (as opposed to `ScousePy`'s initial guesses based on the `SNR` and `alpha` parameters...
+
+`s = scouse.stage_2(config=config_file, refit=True, s1file=s1file, s2file=s2file)`
+
+At this point you will need to check through the fits. This process should be much quicker than making the fits yourself. If you disagree with any of the users fits, or a better solution can be found, the fits can be modified. Changing the fits will automatically update the s2.[chunkID].scousepy file as well as the output file produced on completion. 
+
+## Add and commit any changes
+
+Once the fit check is complete add your changes and commit them using...
+
+`git add -A` <br>
+`git commit -v -m "[commit statement"]` <br>
+
+**Be sure to tag the relevant PR in your commit statement**.
+
+## Push changes
+
+Now we want to push the changes. To do this use the following...
+
+`git push <remote repo> <your branch name>:<original branch name>`
+
+An example of this would be the following...
+
+`git push git@github.com:jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
+
+This will push the changes to the remote repo and update the PR. At which point further review will be necessary.
+
+## Summary
+***
+
+In short, the above process will look something like the following...
 
 * `git remote add upstream git@github.com:ACES-CMZ/WP2_pilot.git` (only need to do this command once.)
    * If you do `git remote -v`, you should see `origin` pointing to your name and `upstream` pointing to `ACES-CMZ`.
