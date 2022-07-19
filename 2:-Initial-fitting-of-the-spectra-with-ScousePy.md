@@ -38,7 +38,7 @@ This will transfer you from the main branch on your fork to a working branch.
 
 To run the fitting the first thing you will need to do is update the `run_scouse_chunks.py` script. Namely you will need to update the following lines
 
-> `s1file='s1.[chunkID].scousepy' # You will need to update these accordingly!! <br>
+> s1file='s1.[chunkID].scousepy' # You will need to update these accordingly!! <br>
 s2file='s2.[chunkID].scousepy' # You will need to update these accordingly!!
 
 Where the chunkID is the corresponding chunk that you have assigned yourself. 
