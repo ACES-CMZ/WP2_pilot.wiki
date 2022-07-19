@@ -66,7 +66,7 @@ This process will push the branch to your forked repo.
 
 ## Create a PR
 
-The next job is to create a pull request. If you head to your forked repo on the GitHub page, this should be obvious. In doing so, please add in the comments a tag to the issue just for completeness, though they should be tagged automatically if you included the tag in your commit statement. 
+The next job is to create a pull request. If you head to your forked repo on the GitHub page, this should be obvious (as in, there should be a big button saying "create pull request"). In doing so, please add in the comments a tag to the issue just for completeness, though they should be tagged automatically if you included the tag in your commit statement. 
 
 ## Update the issue with notes and comments
 
