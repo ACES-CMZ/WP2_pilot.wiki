@@ -87,8 +87,19 @@ Here we want to pull the latest version of the main branch to our local branch. 
 
 This next step of the process follows the first few command line instructions outlined in GitHub for merging a pull request. Though note that we potentially want to make modifications so we don't want to follow these instructions through to completion. We start out by creating a local branch and merging the changes from the PR branch into here for inspection...
 
-`git checkout -b s1.[chunkID].scousepy main` <br>
+`git checkout -b s1.[chunkID].scousepy main` 
+
+**The next step will look slightly different depending on how the fitting was performed**. If the fitting was run prior to forking of the main branch, you should run the following...
+
 `git merge origin/s1.[chunkID].scousepy`
+
+If this does not work (error msg: "merge: origin/s1.22.scousepy - not something we can merge"), you will need to pull the changes from the fitters remote repository, which will look something like...
+
+`git pull https://github.com/USERNAME/WP2_pilot.git s1.[chunkID].scousepy`
+
+for example...
+
+`git pull https://github.com/aschmiedeke/WP2_pilot.git s1.22.scousepy`
 
 where the chunkID is the chunk we are wanting to check that has been fitted by someone else in the team.
 
