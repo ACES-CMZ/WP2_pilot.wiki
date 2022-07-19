@@ -88,7 +88,7 @@ Here we want to pull the latest version of the main branch to our local branch. 
 This next step of the process follows the first few command line instructions outlined in GitHub for merging a pull request. Though note that we potentially want to make modifications so we don't want to follow these instructions through to completion. We start out by creating a local branch and merging the changes from the PR branch into here for inspection...
 
 `git checkout -b s1.[chunkID].scousepy main` <br>
-`git merge origin/s1[chunkID].scousepy`
+`git merge origin/s1.[chunkID].scousepy`
 
 where the chunkID is the chunk we are wanting to check that has been fitted by someone else in the team.
 
