@@ -5,7 +5,7 @@
 
 Once the initial fitting process has been completed, the next step of the procedure is peer review. This is an iterative process between the fitter and an independent reviewer. The following outlines the steps to be undertaken during peer review and each will be described in more detail below. In what follows `F` describes the fitter's responsibilities and `R` those of the reviewer. 
 
-* R: Assign yourself a PR  
+* R: Add yourself as a reviewer
 * R: Make sure you have the main repo added as the remote upstream
 * R: Make sure you are located on the main branch of your forked repo
 * R: Pull any changes from the upstream repo
@@ -17,7 +17,7 @@ Once the initial fitting process has been completed, the next step of the proced
 * R: Approve final solution
 * F/R: Merge into main branch
 
-## R: Assign yourself a PR (and resolve minor conflicts if there are any)
+## R: Add yourself as a reviewer on the PR (and resolve minor conflicts if there are any)
 
 Note that all pull requests have to undergo a review by a researcher other than the person who created the PR. This also applies to the initial fitting. A quick look at the PRs listed in the main repo will show that a review is required. 
 
@@ -25,7 +25,7 @@ To get started, the first thing you want to do is assign yourself to a PR. This 
 
 ![image](https://user-images.githubusercontent.com/11787340/179717042-8645fbaa-0a0e-49d3-a0c0-888871171928.png)
 
-navigate to "assignees" and add yourself to the PR. 
+navigate to "reviewer" and add yourself to the PR. 
 
 The first thing you may notice is that there may be conflicts in the `run_scouse_chunks.py` script. Click on the "resolve conflicts" button that will take you to the next page. 
 
