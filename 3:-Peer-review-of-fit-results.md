@@ -139,5 +139,5 @@ In short, the above process will look something like the following...
 * `git add all`
 * `git commit -m “fitting checked and completed #PR-INDEX”`
 * `git push <remote repo> <your branch name>:<original branch name>`
-  * Example:
+  * Example: <br>
   `git push https://github.com/username-fitter/WP2_pilot.git s1.INDEX.scousepy:s1.INDEX.scousepy`
