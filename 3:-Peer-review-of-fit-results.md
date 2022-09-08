@@ -11,14 +11,13 @@ Once the initial fitting process has been completed, the next step of the proced
 * R: Pull any changes from the upstream repo
 * R: Create a local branch and merge the changes
 * R: Check the fits and document any changes
-* R: Add and commit any changes 
-* R: Push back up to the branch from which the PR came for final review
-* F: Check the comments and the screenshots from the reviewer 
+* R: Add and commit any suggested changes 
+* R: Push changes to fitter's branch
 * F&R: Iterate via comments and converge to final solution
 * R: Approve final solution
 * F/R: Merge into main branch
 
-## Assign yourself a PR (and resolve minor conflicts if there are any)
+## R: Assign yourself a PR (and resolve minor conflicts if there are any)
 
 Note that all pull requests have to undergo a review by a researcher other than the person who created the PR. This also applies to the initial fitting. A quick look at the PRs listed in the main repo will show that a review is required. 
 
@@ -42,7 +41,7 @@ Note how the highlighting has now been removed and the "Mark as resolved" button
 
 **Note that this is the beginning of the review process. Do not click on the "Merge pull request" green button**. Instead continue with the instructions below to continue the review process from the command line. 
 
-## Adding remote upstream
+## R: Adding remote upstream
 
 The first thing that we want to do is make sure that the main repository is added and linked to your fork. If you followed the instructions outlined in page 1 of this wiki, then this should already be the case. To double check first type...
 
@@ -61,19 +60,19 @@ If the upstream isn't there you will need to type...
 
 You can type `git remote -v` again to ensure this now exists. **Note that you can skip this step if the remote upstream was there to start with**.
 
-## Checkout to the main branch
+## R: Checkout to the main branch
 
 This should be self explanatory but to begin, make sure you are on the main branch by typing...
 
 `git checkout main`
 
-## Pull changes from main to local branch
+## R: Pull changes from main to local branch
 
 Here we want to pull the latest version of the main branch to our local branch. This can be done by typing...
 
 `git pull upstream main`
 
-## Preparing for fit checking
+## R: Preparing for fit checking
 
 This next step of the process follows the first few command line instructions outlined in GitHub for merging a pull request. Though note that we potentially want to make modifications so we don't want to follow these instructions through to completion. We start out by creating a local branch and merging the changes from the PR branch into here for inspection...
 
@@ -93,7 +92,7 @@ for example...
 
 where the chunkID is the chunk we are wanting to check that has been fitted by someone else in the team.
 
-## Check the fits
+## R: Check the fits and document any changes
 
 To begin the checking procedure, we first need to modify the `run_scouse_chunks.py` script. Namely you will need to update the following lines
 
@@ -106,16 +105,18 @@ Secondly, you will need to modify the stage 2 command setting `refit=True`. This
 
 At this point you will need to check through the fits. This process should be much quicker than making the fits yourself. If you disagree with any of the users fits, or a better solution can be found, the fits can be modified. Changing the fits will automatically update the s2.[chunkID].scousepy file as well as the output file produced on completion. 
 
-## Add and commit any changes
+Should you wish to make changes to any of the fits, make sure that you take before and after screenshots for documentation and discussion with the fitter. The fits can be changed directly, but the changes should be documented via the comments in the relevant PR. Please also ensure that the spectrum index is either visible in the screenshot. Try to list all changes/screenshots into a single comment such that the original fitter can simply quote reply (and to not fill their email inbox). 
+
+## R: Add and commit any changes
 
 Once the fit check is complete add your changes and commit them using...
 
 `git add -A` <br>
 `git commit -v -m "[commit statement"]` <br>
 
-**Be sure to tag the relevant PR in your commit statement**.
+**Be sure to tag the relevant PR index in your commit statement**.
 
-## Push changes
+## R: Push changes to fitter's branch
 
 Now we want to push the changes. To do this use the following...
 
@@ -126,6 +127,30 @@ An example of this would be the following...
 `git push https://github.com/jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
 
 This will push the changes to the remote repo and update the PR. At which point further review will be necessary.
+
+## F&R: Iterate via comments and converge to final solution
+
+Once the reviewer has pushed their suggested changes, now the iterative process begins towards convergence. Using the documented suggested changes in the PR comments, the fitter should check each suggested change and either approve it or open a dialogue with the reviewer. For example...like done here...(see the original PR conversation [here](https://github.com/ACES-CMZ/WP2_pilot/pull/87):
+
+<img width="982" alt="image" src="https://user-images.githubusercontent.com/11787340/189118364-fffbc162-ba41-4ac3-8990-587720e76f7e.png">
+
+At this point, there may be instances where the fitter and the reviewer are in total agreement. If this is so, the suggested changes from the reviewer can be approved and you can move on to the next stage. 
+
+However, there may be other instances where individual fits may require a different solution that is agreed upon by the fitter and the reviewer. To reach an agreement, both parties will need to ensure they have the latest version of the stage 2 chunk pulled from the fitter's repo. The key point here is to reach a a mutual agreement before any further commits are made. This discussion should be documented in the PR comments. Once an agreement has been reached, either can implement the agreed solution and then commit the change. In the unlikely event that an agreement cannot be reached, get help from someone else in the team. 
+
+## R: Approve final solution
+
+Once all changes have been made, committed and pushed to the fitter's branch, the reviewer then is required to click on the `add your review` link shown below...
+
+<img width="907" alt="image" src="https://user-images.githubusercontent.com/11787340/189123811-debae4f9-48c1-4742-ad10-2b1a610f451e.png">
+
+Next click green `review changes` box in the top right corner, add a comment and select approve changes like so...
+
+<img width="664" alt="image" src="https://user-images.githubusercontent.com/11787340/189124209-0c60f80a-5633-4802-9b2e-ff4a68816e78.png">
+
+## F/R: Merge into main branch
+
+The final part of the process is to then merge the branch into main. This can be done by clicking the big green `merge branch` button on the PR page.
 
 ## Summary
 ***
