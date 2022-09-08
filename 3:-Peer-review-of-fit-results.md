@@ -3,16 +3,20 @@
 # Peer review of fit results
 ***
 
-Once the initial fitting process has been completed, the next step of the procedure is peer review. The following outlines the steps you will need to take in order to review someone's fits and each will be described in more detail below: 
+Once the initial fitting process has been completed, the next step of the procedure is peer review. This is an iterative process between the fitter and an independent reviewer. The following outlines the steps to be undertaken during peer review and each will be described in more detail below. In what follows `F` describes the fitter's responsibilities and `R` those of the reviewer. 
 
-* Assign yourself a PR  
-* Make sure you have the main repo added as the remote upstream
-* Make sure you are located on the main branch of your forked repo
-* Pull any changes from the upstream repo
-* Create a local branch and merge the changes
-* Check the fits
-* Add and commit any changes 
-* Push back up to the branch from which the PR came for final review
+* R: Assign yourself a PR  
+* R: Make sure you have the main repo added as the remote upstream
+* R: Make sure you are located on the main branch of your forked repo
+* R: Pull any changes from the upstream repo
+* R: Create a local branch and merge the changes
+* R: Check the fits and document any changes
+* R: Add and commit any changes 
+* R: Push back up to the branch from which the PR came for final review
+* F: Check the comments and the screenshots from the reviewer 
+* F&R: Iterate via comments and converge to final solution
+* R: Approve final solution
+* F/R: Merge into main branch
 
 ## Assign yourself a PR (and resolve minor conflicts if there are any)
 
