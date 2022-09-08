@@ -141,3 +141,5 @@ In short, the above process will look something like the following...
 * `git push <remote repo> <your branch name>:<original branch name>`
   * Example:
   `git push git@github.com:jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
+  * Or:
+  `git push https://github.com/aschmiedeke/WP2_pilot.git s1.22.scousepy:s1.22.scousepy`
