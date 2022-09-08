@@ -137,9 +137,7 @@ In short, the above process will look something like the following...
   * `git merge origin/s1.INDEX.scousepy`
 * Modify run_scouse_chunks.py and check fits
 * `git add all`
-* `git commit -m “fitting checked and completed #INDEX+1”`
+* `git commit -m “fitting checked and completed #PR-INDEX”`
 * `git push <remote repo> <your branch name>:<original branch name>`
   * Example:
-  `git push git@github.com:jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
-  * Or:
-  `git push https://github.com/aschmiedeke/WP2_pilot.git s1.22.scousepy:s1.22.scousepy`
+  `git push https://github.com/username-of-fitter/WP2_pilot.git s1.INDEX.scousepy:s1.INDEX.scousepy`
