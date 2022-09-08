@@ -6,5 +6,3 @@ These pages describe the step-by-step process for fitting spectra, uploading you
 [1: Getting started (GitHub)](https://github.com/ACES-CMZ/WP2_pilot/wiki/1:-Getting-started-(GitHub)) <br>
 [2: Initial fitting of the spectra with ScousePy](https://github.com/ACES-CMZ/WP2_pilot/wiki/2:-Initial-fitting-of-the-spectra-with-ScousePy) <br>
 [3: Peer review of fit results](https://github.com/ACES-CMZ/WP2_pilot/wiki/3:-Peer-review-of-fit-results) <br>
-[4: Review discussion between fitter and reviewer](https://github.com/ACES-CMZ/WP2_pilot/wiki/4:-Review-discussion-between-fitter-and-reviewer) <br>
-[5: Merge into main WP branch](https://github.com/ACES-CMZ/WP2_pilot/wiki/5:-Merge-into-main-WP-branch)
