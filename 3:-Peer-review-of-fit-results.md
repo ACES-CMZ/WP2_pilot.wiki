@@ -124,7 +124,7 @@ Now we want to push the changes. To do this use the following...
 
 An example of this would be the following...
 
-`git push https://github.com/jdhenshaw/WP2_pilot.git jdhenshaw-test_workflow:test_workflow`
+`git push https://github.com/username-fitter/WP2_pilot.git s1.[chunkID].scousepy:s1.[chunkID].scousepy`
 
 This will push the changes to the remote repo and update the PR. At which point further review will be necessary.
 
